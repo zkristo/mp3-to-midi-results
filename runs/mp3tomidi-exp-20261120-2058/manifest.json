@@ -1,0 +1,863 @@
+{
+ "id": "mp3tomidi-exp-20261120-2058",
+ "kind": "experiment",
+ "summary": {
+  "run": "mp3tomidi-exp",
+  "kind": "experiment",
+  "tracks": [
+   "Olivera_Live_Zadar",
+   "Track00001",
+   "Track00002",
+   "Track00003",
+   "Track00004",
+   "Track00005"
+  ],
+  "rows": 648,
+  "failures": 0,
+  "usable": 375,
+  "seconds": 3698.3,
+  "missing": []
+ },
+ "built": "2026-11-22 13:54",
+ "report_html": "<h1>mp3tomidi report</h1>\n<h2>Failures</h2>\n<p>None.</p>\n<h2>Separation (BabySlakh, SI-SDR dB, mean over tracks; higher is better)</h2>\n<table><thead><tr><th>separator</th><th>vocals</th><th>drums</th><th>bass</th><th>guitar</th><th>piano</th><th>other</th></tr></thead><tbody><tr><td>bsroformer_sw</td><td>\u2013</td><td>11.73</td><td>12.56</td><td>1.50</td><td>5.47</td><td>8.75</td></tr><tr><td>demucs_6s</td><td>\u2013</td><td>8.79</td><td>7.02</td><td>-16.50</td><td>-5.89</td><td>-2.68</td></tr></tbody></table>\n<p>BabySlakh is 16 kHz audio upsampled for the separators, so absolute SDR is lower than on real recordings; the comparison is fair.</p>\n<h2>Transcription (BabySlakh, note onset F1, mean over tracks)</h2>\n<p><code>oracle</code> = the true stem (scores the transcriber alone); <code>mix</code> = the whole song, no separation. <code>v1</code> = after clean-up (min length, one note at a time for bass). <code>on+off</code> = onset and offset both right.</p>\n<h3>drums</h3>\n<table><thead><tr><th>source</th><th>transcriber</th><th>raw</th><th>v1</th><th>v1 on+off</th><th>tracks</th></tr></thead><tbody><tr><td>mix</td><td>yourmt3</td><td>0.956</td><td>0.956</td><td>\u2013</td><td>5</td></tr><tr><td>oracle</td><td>yourmt3</td><td>0.952</td><td>0.952</td><td>\u2013</td><td>5</td></tr><tr><td>bsroformer_sw</td><td>yourmt3</td><td>0.917</td><td>0.917</td><td>\u2013</td><td>5</td></tr><tr><td>demucs_6s</td><td>yourmt3</td><td>0.766</td><td>0.766</td><td>\u2013</td><td>5</td></tr><tr><td>demucs_6s</td><td>drums_onset</td><td>0.355</td><td>0.355</td><td>\u2013</td><td>5</td></tr><tr><td>bsroformer_sw</td><td>drums_onset</td><td>0.337</td><td>0.337</td><td>\u2013</td><td>5</td></tr><tr><td>oracle</td><td>drums_onset</td><td>0.317</td><td>0.317</td><td>\u2013</td><td>5</td></tr></tbody></table>\n<h3>bass</h3>\n<table><thead><tr><th>source</th><th>transcriber</th><th>raw</th><th>v1</th><th>v1 on+off</th><th>tracks</th></tr></thead><tbody><tr><td>oracle</td><td>yourmt3</td><td>0.978</td><td>0.974</td><td>0.892</td><td>5</td></tr><tr><td>mix</td><td>yourmt3</td><td>0.962</td><td>0.960</td><td>0.901</td><td>5</td></tr><tr><td>bsroformer_sw</td><td>yourmt3</td><td>0.925</td><td>0.927</td><td>0.850</td><td>5</td></tr><tr><td>oracle</td><td>basic_pitch</td><td>0.631</td><td>0.826</td><td>0.407</td><td>5</td></tr><tr><td>demucs_6s</td><td>yourmt3</td><td>0.702</td><td>0.824</td><td>0.724</td><td>5</td></tr><tr><td>bsroformer_sw</td><td>basic_pitch</td><td>0.691</td><td>0.819</td><td>0.399</td><td>5</td></tr><tr><td>demucs_6s</td><td>basic_pitch</td><td>0.573</td><td>0.662</td><td>0.300</td><td>5</td></tr></tbody></table>\n<h3>guitar</h3>\n<table><thead><tr><th>source</th><th>transcriber</th><th>raw</th><th>v1</th><th>v1 on+off</th><th>tracks</th></tr></thead><tbody><tr><td>oracle</td><td>yourmt3</td><td>0.949</td><td>0.745</td><td>0.708</td><td>5</td></tr><tr><td>mix</td><td>yourmt3</td><td>0.904</td><td>0.704</td><td>0.630</td><td>5</td></tr><tr><td>bsroformer_sw</td><td>yourmt3</td><td>0.640</td><td>0.515</td><td>0.446</td><td>5</td></tr><tr><td>oracle</td><td>basic_pitch</td><td>0.430</td><td>0.430</td><td>0.197</td><td>5</td></tr><tr><td>bsroformer_sw</td><td>basic_pitch</td><td>0.301</td><td>0.301</td><td>0.159</td><td>5</td></tr><tr><td>demucs_6s</td><td>yourmt3</td><td>0.252</td><td>0.259</td><td>0.188</td><td>5</td></tr><tr><td>demucs_6s</td><td>basic_pitch</td><td>0.201</td><td>0.201</td><td>0.092</td><td>5</td></tr></tbody></table>\n<h3>piano</h3>\n<table><thead><tr><th>source</th><th>transcriber</th><th>raw</th><th>v1</th><th>v1 on+off</th><th>tracks</th></tr></thead><tbody><tr><td>oracle</td><td>yourmt3</td><td>0.986</td><td>0.969</td><td>0.799</td><td>5</td></tr><tr><td>oracle</td><td>piano_transcription</td><td>0.941</td><td>0.942</td><td>0.726</td><td>5</td></tr><tr><td>mix</td><td>yourmt3</td><td>0.907</td><td>0.900</td><td>0.663</td><td>5</td></tr><tr><td>bsroformer_sw</td><td>yourmt3</td><td>0.847</td><td>0.840</td><td>0.586</td><td>5</td></tr><tr><td>oracle</td><td>basic_pitch</td><td>0.797</td><td>0.797</td><td>0.210</td><td>5</td></tr><tr><td>bsroformer_sw</td><td>piano_transcription</td><td>0.714</td><td>0.791</td><td>0.494</td><td>5</td></tr><tr><td>bsroformer_sw</td><td>basic_pitch</td><td>0.774</td><td>0.774</td><td>0.165</td><td>5</td></tr><tr><td>demucs_6s</td><td>piano_transcription</td><td>0.315</td><td>0.313</td><td>0.117</td><td>5</td></tr><tr><td>demucs_6s</td><td>basic_pitch</td><td>0.286</td><td>0.286</td><td>0.061</td><td>5</td></tr><tr><td>demucs_6s</td><td>yourmt3</td><td>0.245</td><td>0.253</td><td>0.140</td><td>5</td></tr></tbody></table>\n<h3>other</h3>\n<table><thead><tr><th>source</th><th>transcriber</th><th>raw</th><th>v1</th><th>v1 on+off</th><th>tracks</th></tr></thead><tbody><tr><td>mix</td><td>yourmt3</td><td>0.810</td><td>0.789</td><td>0.714</td><td>4</td></tr><tr><td>oracle</td><td>yourmt3</td><td>0.792</td><td>0.768</td><td>0.701</td><td>4</td></tr><tr><td>bsroformer_sw</td><td>yourmt3</td><td>0.632</td><td>0.619</td><td>0.555</td><td>4</td></tr><tr><td>demucs_6s</td><td>yourmt3</td><td>0.391</td><td>0.382</td><td>0.296</td><td>4</td></tr><tr><td>bsroformer_sw</td><td>basic_pitch</td><td>0.167</td><td>0.167</td><td>0.050</td><td>4</td></tr><tr><td>oracle</td><td>basic_pitch</td><td>0.163</td><td>0.163</td><td>0.056</td><td>4</td></tr><tr><td>demucs_6s</td><td>basic_pitch</td><td>0.100</td><td>0.100</td><td>0.023</td><td>4</td></tr></tbody></table>\n<h2>Ground-truth corrections</h2>\n<p>BabySlakh sources whose audio sounds an octave away from their MIDI, decided per source from its own audio (&gt;= 90% of notes agreeing; slakh.octave_shift). Applied to basses only, where audio and transcribers agree; elsewhere (organs, the odd synth) it is ambiguous and the MIDI is kept.</p>\n<table><thead><tr><th>track</th><th>source</th><th>class</th><th>sounds</th><th>applied</th></tr></thead><tbody><tr><td>Track00001</td><td>S03</td><td>Bass</td><td>-12</td><td>yes</td></tr><tr><td>Track00001</td><td>S05</td><td>Organ</td><td>-12</td><td>no</td></tr><tr><td>Track00001</td><td>S09</td><td>Organ</td><td>-12</td><td>no</td></tr><tr><td>Track00001</td><td>S10</td><td>Organ</td><td>-12</td><td>no</td></tr><tr><td>Track00002</td><td>S01</td><td>Bass</td><td>-12</td><td>yes</td></tr><tr><td>Track00002</td><td>S02</td><td>Synth Lead</td><td>-12</td><td>no</td></tr><tr><td>Track00002</td><td>S08</td><td>Guitar</td><td>-12</td><td>no</td></tr><tr><td>Track00003</td><td>S01</td><td>Bass</td><td>-12</td><td>yes</td></tr><tr><td>Track00004</td><td>S01</td><td>Bass</td><td>-12</td><td>yes</td></tr><tr><td>Track00004</td><td>S03</td><td>Organ</td><td>-12</td><td>no</td></tr><tr><td>Track00005</td><td>S04</td><td>Bass</td><td>-12</td><td>yes</td></tr><tr><td>Track00005</td><td>S05</td><td>Chromatic Percussion</td><td>-12</td><td>no</td></tr></tbody></table>\n<h2>Cost (T4 session)</h2>\n<p>basic_pitch and drums_onset run on the CPU; the rest on one T4 each.</p>\n<table><thead><tr><th>stage</th><th>backend</th><th>jobs</th><th>seconds per audio minute</th><th>peak GPU GB</th></tr></thead><tbody><tr><td>separation</td><td>bsroformer_sw</td><td>6</td><td>14.7</td><td>\u2013</td></tr><tr><td>separation</td><td>demucs_6s</td><td>6</td><td>3.8</td><td>0.58</td></tr><tr><td>transcription</td><td>basic_pitch</td><td>72</td><td>2.3</td><td>\u2013</td></tr><tr><td>transcription</td><td>drums_onset</td><td>17</td><td>0.6</td><td>\u2013</td></tr><tr><td>transcription</td><td>piano_transcription</td><td>17</td><td>8.5</td><td>0.33</td></tr><tr><td>transcription</td><td>yourmt3</td><td>95</td><td>7.4</td><td>5.00</td></tr></tbody></table>\n<h2>Your songs (listen in <code>out/&lt;song&gt;/&lt;source&gt;/&lt;transcriber&gt;/preview/</code>)</h2>\n<ul><li><strong>Olivera_Live_Zadar</strong> \u2014 bsroformer_sw/basic_pitch: vocals 271, bass 402, guitar 1397, piano 1721, other 294</li><li><strong>Olivera_Live_Zadar</strong> \u2014 bsroformer_sw/drums_onset: drums 5297</li><li><strong>Olivera_Live_Zadar</strong> \u2014 bsroformer_sw/piano_transcription: piano 1959</li><li><strong>Olivera_Live_Zadar</strong> \u2014 bsroformer_sw/yourmt3: vocals 388, drums 330, bass 127, guitar 2933, piano 2082, other 83</li><li><strong>Olivera_Live_Zadar</strong> \u2014 demucs_6s/basic_pitch: vocals 354, bass 402, guitar 1098, piano 526, other 805</li><li><strong>Olivera_Live_Zadar</strong> \u2014 demucs_6s/drums_onset: drums 7523</li><li><strong>Olivera_Live_Zadar</strong> \u2014 demucs_6s/piano_transcription: piano 1368</li><li><strong>Olivera_Live_Zadar</strong> \u2014 demucs_6s/yourmt3: vocals 447, drums 287, bass 156, guitar 3323, piano 1564, other 1410</li><li><strong>Olivera_Live_Zadar</strong> \u2014 mix/yourmt3: drums 585, bass 116, guitar 1577, piano 1782, other 1193</li></ul>\n<h2>Suggested <code>choose</code> for configs/default.yaml</h2>\n<p>Best per stem on BabySlakh (v1 onset F1). Vocals have no ground truth there: pick them by ear from the song previews.</p>\n<pre><code>choose:\n  drums: mix/yourmt3   # F1 0.956\n  bass: mix/yourmt3   # F1 0.960\n  guitar: mix/yourmt3   # F1 0.704\n  piano: mix/yourmt3   # F1 0.900\n  other: mix/yourmt3   # F1 0.789</code></pre>",
+ "songs": [
+  {
+   "title": "Olivera Live Zadar",
+   "encrypted": true,
+   "original": {
+    "path": "runs/mp3tomidi-exp-20261120-2058/files/f0001.bin",
+    "enc": true,
+    "type": "audio/mpeg",
+    "name": "Olivera_Live_Zadar.mp3"
+   },
+   "full": [
+    {
+     "label": "BS-RoFormer \u2192 Basic Pitch",
+     "audio": {
+      "path": "runs/mp3tomidi-exp-20261120-2058/files/f0002.bin",
+      "enc": true,
+      "type": "audio/mpeg",
+      "name": "Olivera_Live_Zadar bsroformer_sw basic_pitch.mp3"
+     },
+     "midi": {
+      "path": "runs/mp3tomidi-exp-20261120-2058/files/f0003.bin",
+      "enc": true,
+      "type": "audio/midi",
+      "name": "Olivera_Live_Zadar bsroformer_sw basic_pitch.mid"
+     }
+    },
+    {
+     "label": "BS-RoFormer \u2192 drum baseline",
+     "audio": {
+      "path": "runs/mp3tomidi-exp-20261120-2058/files/f0004.bin",
+      "enc": true,
+      "type": "audio/mpeg",
+      "name": "Olivera_Live_Zadar bsroformer_sw drums_onset.mp3"
+     },
+     "midi": {
+      "path": "runs/mp3tomidi-exp-20261120-2058/files/f0005.bin",
+      "enc": true,
+      "type": "audio/midi",
+      "name": "Olivera_Live_Zadar bsroformer_sw drums_onset.mid"
+     }
+    },
+    {
+     "label": "BS-RoFormer \u2192 piano model",
+     "audio": {
+      "path": "runs/mp3tomidi-exp-20261120-2058/files/f0006.bin",
+      "enc": true,
+      "type": "audio/mpeg",
+      "name": "Olivera_Live_Zadar bsroformer_sw piano_transcription.mp3"
+     },
+     "midi": {
+      "path": "runs/mp3tomidi-exp-20261120-2058/files/f0007.bin",
+      "enc": true,
+      "type": "audio/midi",
+      "name": "Olivera_Live_Zadar bsroformer_sw piano_transcription.mid"
+     }
+    },
+    {
+     "label": "BS-RoFormer \u2192 YourMT3",
+     "audio": {
+      "path": "runs/mp3tomidi-exp-20261120-2058/files/f0008.bin",
+      "enc": true,
+      "type": "audio/mpeg",
+      "name": "Olivera_Live_Zadar bsroformer_sw yourmt3.mp3"
+     },
+     "midi": {
+      "path": "runs/mp3tomidi-exp-20261120-2058/files/f0009.bin",
+      "enc": true,
+      "type": "audio/midi",
+      "name": "Olivera_Live_Zadar bsroformer_sw yourmt3.mid"
+     }
+    },
+    {
+     "label": "Demucs \u2192 Basic Pitch",
+     "audio": {
+      "path": "runs/mp3tomidi-exp-20261120-2058/files/f0010.bin",
+      "enc": true,
+      "type": "audio/mpeg",
+      "name": "Olivera_Live_Zadar demucs_6s basic_pitch.mp3"
+     },
+     "midi": {
+      "path": "runs/mp3tomidi-exp-20261120-2058/files/f0011.bin",
+      "enc": true,
+      "type": "audio/midi",
+      "name": "Olivera_Live_Zadar demucs_6s basic_pitch.mid"
+     }
+    },
+    {
+     "label": "Demucs \u2192 drum baseline",
+     "audio": {
+      "path": "runs/mp3tomidi-exp-20261120-2058/files/f0012.bin",
+      "enc": true,
+      "type": "audio/mpeg",
+      "name": "Olivera_Live_Zadar demucs_6s drums_onset.mp3"
+     },
+     "midi": {
+      "path": "runs/mp3tomidi-exp-20261120-2058/files/f0013.bin",
+      "enc": true,
+      "type": "audio/midi",
+      "name": "Olivera_Live_Zadar demucs_6s drums_onset.mid"
+     }
+    },
+    {
+     "label": "Demucs \u2192 piano model",
+     "audio": {
+      "path": "runs/mp3tomidi-exp-20261120-2058/files/f0014.bin",
+      "enc": true,
+      "type": "audio/mpeg",
+      "name": "Olivera_Live_Zadar demucs_6s piano_transcription.mp3"
+     },
+     "midi": {
+      "path": "runs/mp3tomidi-exp-20261120-2058/files/f0015.bin",
+      "enc": true,
+      "type": "audio/midi",
+      "name": "Olivera_Live_Zadar demucs_6s piano_transcription.mid"
+     }
+    },
+    {
+     "label": "Demucs \u2192 YourMT3",
+     "audio": {
+      "path": "runs/mp3tomidi-exp-20261120-2058/files/f0016.bin",
+      "enc": true,
+      "type": "audio/mpeg",
+      "name": "Olivera_Live_Zadar demucs_6s yourmt3.mp3"
+     },
+     "midi": {
+      "path": "runs/mp3tomidi-exp-20261120-2058/files/f0017.bin",
+      "enc": true,
+      "type": "audio/midi",
+      "name": "Olivera_Live_Zadar demucs_6s yourmt3.mid"
+     }
+    },
+    {
+     "label": "whole song \u2192 YourMT3",
+     "audio": {
+      "path": "runs/mp3tomidi-exp-20261120-2058/files/f0018.bin",
+      "enc": true,
+      "type": "audio/mpeg",
+      "name": "Olivera_Live_Zadar mix yourmt3.mp3"
+     },
+     "midi": {
+      "path": "runs/mp3tomidi-exp-20261120-2058/files/f0019.bin",
+      "enc": true,
+      "type": "audio/midi",
+      "name": "Olivera_Live_Zadar mix yourmt3.mid"
+     }
+    }
+   ],
+   "stems": [
+    {
+     "stem": "vocals",
+     "rows": [
+      {
+       "label": "separated by BS-RoFormer",
+       "kind": "stem",
+       "audio": {
+        "path": "runs/mp3tomidi-exp-20261120-2058/files/f0020.bin",
+        "enc": true,
+        "type": "audio/mpeg",
+        "name": "Olivera_Live_Zadar bsroformer_sw vocals.mp3"
+       },
+       "midi": null
+      },
+      {
+       "label": "separated by Demucs",
+       "kind": "stem",
+       "audio": {
+        "path": "runs/mp3tomidi-exp-20261120-2058/files/f0021.bin",
+        "enc": true,
+        "type": "audio/mpeg",
+        "name": "Olivera_Live_Zadar demucs_6s vocals.mp3"
+       },
+       "midi": null
+      },
+      {
+       "label": "MIDI: BS-RoFormer \u2192 Basic Pitch",
+       "kind": "midi",
+       "best": false,
+       "audio": {
+        "path": "runs/mp3tomidi-exp-20261120-2058/files/f0023.bin",
+        "enc": true,
+        "type": "audio/mpeg",
+        "name": "Olivera_Live_Zadar bsroformer_sw basic_pitch vocals.mp3"
+       },
+       "midi": {
+        "path": "runs/mp3tomidi-exp-20261120-2058/files/f0022.bin",
+        "enc": true,
+        "type": "audio/midi",
+        "name": "Olivera_Live_Zadar bsroformer_sw basic_pitch vocals.mid"
+       }
+      },
+      {
+       "label": "MIDI: BS-RoFormer \u2192 YourMT3",
+       "kind": "midi",
+       "best": false,
+       "audio": {
+        "path": "runs/mp3tomidi-exp-20261120-2058/files/f0025.bin",
+        "enc": true,
+        "type": "audio/mpeg",
+        "name": "Olivera_Live_Zadar bsroformer_sw yourmt3 vocals.mp3"
+       },
+       "midi": {
+        "path": "runs/mp3tomidi-exp-20261120-2058/files/f0024.bin",
+        "enc": true,
+        "type": "audio/midi",
+        "name": "Olivera_Live_Zadar bsroformer_sw yourmt3 vocals.mid"
+       }
+      },
+      {
+       "label": "MIDI: Demucs \u2192 Basic Pitch",
+       "kind": "midi",
+       "best": false,
+       "audio": {
+        "path": "runs/mp3tomidi-exp-20261120-2058/files/f0027.bin",
+        "enc": true,
+        "type": "audio/mpeg",
+        "name": "Olivera_Live_Zadar demucs_6s basic_pitch vocals.mp3"
+       },
+       "midi": {
+        "path": "runs/mp3tomidi-exp-20261120-2058/files/f0026.bin",
+        "enc": true,
+        "type": "audio/midi",
+        "name": "Olivera_Live_Zadar demucs_6s basic_pitch vocals.mid"
+       }
+      },
+      {
+       "label": "MIDI: Demucs \u2192 YourMT3",
+       "kind": "midi",
+       "best": false,
+       "audio": {
+        "path": "runs/mp3tomidi-exp-20261120-2058/files/f0029.bin",
+        "enc": true,
+        "type": "audio/mpeg",
+        "name": "Olivera_Live_Zadar demucs_6s yourmt3 vocals.mp3"
+       },
+       "midi": {
+        "path": "runs/mp3tomidi-exp-20261120-2058/files/f0028.bin",
+        "enc": true,
+        "type": "audio/midi",
+        "name": "Olivera_Live_Zadar demucs_6s yourmt3 vocals.mid"
+       }
+      }
+     ]
+    },
+    {
+     "stem": "drums",
+     "rows": [
+      {
+       "label": "separated by BS-RoFormer",
+       "kind": "stem",
+       "audio": {
+        "path": "runs/mp3tomidi-exp-20261120-2058/files/f0030.bin",
+        "enc": true,
+        "type": "audio/mpeg",
+        "name": "Olivera_Live_Zadar bsroformer_sw drums.mp3"
+       },
+       "midi": null
+      },
+      {
+       "label": "separated by Demucs",
+       "kind": "stem",
+       "audio": {
+        "path": "runs/mp3tomidi-exp-20261120-2058/files/f0031.bin",
+        "enc": true,
+        "type": "audio/mpeg",
+        "name": "Olivera_Live_Zadar demucs_6s drums.mp3"
+       },
+       "midi": null
+      },
+      {
+       "label": "MIDI: BS-RoFormer \u2192 drum baseline",
+       "kind": "midi",
+       "best": false,
+       "audio": {
+        "path": "runs/mp3tomidi-exp-20261120-2058/files/f0033.bin",
+        "enc": true,
+        "type": "audio/mpeg",
+        "name": "Olivera_Live_Zadar bsroformer_sw drums_onset drums.mp3"
+       },
+       "midi": {
+        "path": "runs/mp3tomidi-exp-20261120-2058/files/f0032.bin",
+        "enc": true,
+        "type": "audio/midi",
+        "name": "Olivera_Live_Zadar bsroformer_sw drums_onset drums.mid"
+       }
+      },
+      {
+       "label": "MIDI: BS-RoFormer \u2192 YourMT3",
+       "kind": "midi",
+       "best": false,
+       "audio": {
+        "path": "runs/mp3tomidi-exp-20261120-2058/files/f0035.bin",
+        "enc": true,
+        "type": "audio/mpeg",
+        "name": "Olivera_Live_Zadar bsroformer_sw yourmt3 drums.mp3"
+       },
+       "midi": {
+        "path": "runs/mp3tomidi-exp-20261120-2058/files/f0034.bin",
+        "enc": true,
+        "type": "audio/midi",
+        "name": "Olivera_Live_Zadar bsroformer_sw yourmt3 drums.mid"
+       }
+      },
+      {
+       "label": "MIDI: Demucs \u2192 drum baseline",
+       "kind": "midi",
+       "best": false,
+       "audio": {
+        "path": "runs/mp3tomidi-exp-20261120-2058/files/f0037.bin",
+        "enc": true,
+        "type": "audio/mpeg",
+        "name": "Olivera_Live_Zadar demucs_6s drums_onset drums.mp3"
+       },
+       "midi": {
+        "path": "runs/mp3tomidi-exp-20261120-2058/files/f0036.bin",
+        "enc": true,
+        "type": "audio/midi",
+        "name": "Olivera_Live_Zadar demucs_6s drums_onset drums.mid"
+       }
+      },
+      {
+       "label": "MIDI: Demucs \u2192 YourMT3",
+       "kind": "midi",
+       "best": false,
+       "audio": {
+        "path": "runs/mp3tomidi-exp-20261120-2058/files/f0039.bin",
+        "enc": true,
+        "type": "audio/mpeg",
+        "name": "Olivera_Live_Zadar demucs_6s yourmt3 drums.mp3"
+       },
+       "midi": {
+        "path": "runs/mp3tomidi-exp-20261120-2058/files/f0038.bin",
+        "enc": true,
+        "type": "audio/midi",
+        "name": "Olivera_Live_Zadar demucs_6s yourmt3 drums.mid"
+       }
+      },
+      {
+       "label": "MIDI: whole song \u2192 YourMT3",
+       "kind": "midi",
+       "best": true,
+       "audio": {
+        "path": "runs/mp3tomidi-exp-20261120-2058/files/f0041.bin",
+        "enc": true,
+        "type": "audio/mpeg",
+        "name": "Olivera_Live_Zadar mix yourmt3 drums.mp3"
+       },
+       "midi": {
+        "path": "runs/mp3tomidi-exp-20261120-2058/files/f0040.bin",
+        "enc": true,
+        "type": "audio/midi",
+        "name": "Olivera_Live_Zadar mix yourmt3 drums.mid"
+       }
+      }
+     ]
+    },
+    {
+     "stem": "bass",
+     "rows": [
+      {
+       "label": "separated by BS-RoFormer",
+       "kind": "stem",
+       "audio": {
+        "path": "runs/mp3tomidi-exp-20261120-2058/files/f0042.bin",
+        "enc": true,
+        "type": "audio/mpeg",
+        "name": "Olivera_Live_Zadar bsroformer_sw bass.mp3"
+       },
+       "midi": null
+      },
+      {
+       "label": "separated by Demucs",
+       "kind": "stem",
+       "audio": {
+        "path": "runs/mp3tomidi-exp-20261120-2058/files/f0043.bin",
+        "enc": true,
+        "type": "audio/mpeg",
+        "name": "Olivera_Live_Zadar demucs_6s bass.mp3"
+       },
+       "midi": null
+      },
+      {
+       "label": "MIDI: BS-RoFormer \u2192 Basic Pitch",
+       "kind": "midi",
+       "best": false,
+       "audio": {
+        "path": "runs/mp3tomidi-exp-20261120-2058/files/f0045.bin",
+        "enc": true,
+        "type": "audio/mpeg",
+        "name": "Olivera_Live_Zadar bsroformer_sw basic_pitch bass.mp3"
+       },
+       "midi": {
+        "path": "runs/mp3tomidi-exp-20261120-2058/files/f0044.bin",
+        "enc": true,
+        "type": "audio/midi",
+        "name": "Olivera_Live_Zadar bsroformer_sw basic_pitch bass.mid"
+       }
+      },
+      {
+       "label": "MIDI: BS-RoFormer \u2192 YourMT3",
+       "kind": "midi",
+       "best": false,
+       "audio": {
+        "path": "runs/mp3tomidi-exp-20261120-2058/files/f0047.bin",
+        "enc": true,
+        "type": "audio/mpeg",
+        "name": "Olivera_Live_Zadar bsroformer_sw yourmt3 bass.mp3"
+       },
+       "midi": {
+        "path": "runs/mp3tomidi-exp-20261120-2058/files/f0046.bin",
+        "enc": true,
+        "type": "audio/midi",
+        "name": "Olivera_Live_Zadar bsroformer_sw yourmt3 bass.mid"
+       }
+      },
+      {
+       "label": "MIDI: Demucs \u2192 Basic Pitch",
+       "kind": "midi",
+       "best": false,
+       "audio": {
+        "path": "runs/mp3tomidi-exp-20261120-2058/files/f0049.bin",
+        "enc": true,
+        "type": "audio/mpeg",
+        "name": "Olivera_Live_Zadar demucs_6s basic_pitch bass.mp3"
+       },
+       "midi": {
+        "path": "runs/mp3tomidi-exp-20261120-2058/files/f0048.bin",
+        "enc": true,
+        "type": "audio/midi",
+        "name": "Olivera_Live_Zadar demucs_6s basic_pitch bass.mid"
+       }
+      },
+      {
+       "label": "MIDI: Demucs \u2192 YourMT3",
+       "kind": "midi",
+       "best": false,
+       "audio": {
+        "path": "runs/mp3tomidi-exp-20261120-2058/files/f0051.bin",
+        "enc": true,
+        "type": "audio/mpeg",
+        "name": "Olivera_Live_Zadar demucs_6s yourmt3 bass.mp3"
+       },
+       "midi": {
+        "path": "runs/mp3tomidi-exp-20261120-2058/files/f0050.bin",
+        "enc": true,
+        "type": "audio/midi",
+        "name": "Olivera_Live_Zadar demucs_6s yourmt3 bass.mid"
+       }
+      },
+      {
+       "label": "MIDI: whole song \u2192 YourMT3",
+       "kind": "midi",
+       "best": true,
+       "audio": {
+        "path": "runs/mp3tomidi-exp-20261120-2058/files/f0053.bin",
+        "enc": true,
+        "type": "audio/mpeg",
+        "name": "Olivera_Live_Zadar mix yourmt3 bass.mp3"
+       },
+       "midi": {
+        "path": "runs/mp3tomidi-exp-20261120-2058/files/f0052.bin",
+        "enc": true,
+        "type": "audio/midi",
+        "name": "Olivera_Live_Zadar mix yourmt3 bass.mid"
+       }
+      }
+     ]
+    },
+    {
+     "stem": "guitar",
+     "rows": [
+      {
+       "label": "separated by BS-RoFormer",
+       "kind": "stem",
+       "audio": {
+        "path": "runs/mp3tomidi-exp-20261120-2058/files/f0054.bin",
+        "enc": true,
+        "type": "audio/mpeg",
+        "name": "Olivera_Live_Zadar bsroformer_sw guitar.mp3"
+       },
+       "midi": null
+      },
+      {
+       "label": "separated by Demucs",
+       "kind": "stem",
+       "audio": {
+        "path": "runs/mp3tomidi-exp-20261120-2058/files/f0055.bin",
+        "enc": true,
+        "type": "audio/mpeg",
+        "name": "Olivera_Live_Zadar demucs_6s guitar.mp3"
+       },
+       "midi": null
+      },
+      {
+       "label": "MIDI: BS-RoFormer \u2192 Basic Pitch",
+       "kind": "midi",
+       "best": false,
+       "audio": {
+        "path": "runs/mp3tomidi-exp-20261120-2058/files/f0057.bin",
+        "enc": true,
+        "type": "audio/mpeg",
+        "name": "Olivera_Live_Zadar bsroformer_sw basic_pitch guitar.mp3"
+       },
+       "midi": {
+        "path": "runs/mp3tomidi-exp-20261120-2058/files/f0056.bin",
+        "enc": true,
+        "type": "audio/midi",
+        "name": "Olivera_Live_Zadar bsroformer_sw basic_pitch guitar.mid"
+       }
+      },
+      {
+       "label": "MIDI: BS-RoFormer \u2192 YourMT3",
+       "kind": "midi",
+       "best": false,
+       "audio": {
+        "path": "runs/mp3tomidi-exp-20261120-2058/files/f0059.bin",
+        "enc": true,
+        "type": "audio/mpeg",
+        "name": "Olivera_Live_Zadar bsroformer_sw yourmt3 guitar.mp3"
+       },
+       "midi": {
+        "path": "runs/mp3tomidi-exp-20261120-2058/files/f0058.bin",
+        "enc": true,
+        "type": "audio/midi",
+        "name": "Olivera_Live_Zadar bsroformer_sw yourmt3 guitar.mid"
+       }
+      },
+      {
+       "label": "MIDI: Demucs \u2192 Basic Pitch",
+       "kind": "midi",
+       "best": false,
+       "audio": {
+        "path": "runs/mp3tomidi-exp-20261120-2058/files/f0061.bin",
+        "enc": true,
+        "type": "audio/mpeg",
+        "name": "Olivera_Live_Zadar demucs_6s basic_pitch guitar.mp3"
+       },
+       "midi": {
+        "path": "runs/mp3tomidi-exp-20261120-2058/files/f0060.bin",
+        "enc": true,
+        "type": "audio/midi",
+        "name": "Olivera_Live_Zadar demucs_6s basic_pitch guitar.mid"
+       }
+      },
+      {
+       "label": "MIDI: Demucs \u2192 YourMT3",
+       "kind": "midi",
+       "best": false,
+       "audio": {
+        "path": "runs/mp3tomidi-exp-20261120-2058/files/f0063.bin",
+        "enc": true,
+        "type": "audio/mpeg",
+        "name": "Olivera_Live_Zadar demucs_6s yourmt3 guitar.mp3"
+       },
+       "midi": {
+        "path": "runs/mp3tomidi-exp-20261120-2058/files/f0062.bin",
+        "enc": true,
+        "type": "audio/midi",
+        "name": "Olivera_Live_Zadar demucs_6s yourmt3 guitar.mid"
+       }
+      },
+      {
+       "label": "MIDI: whole song \u2192 YourMT3",
+       "kind": "midi",
+       "best": true,
+       "audio": {
+        "path": "runs/mp3tomidi-exp-20261120-2058/files/f0065.bin",
+        "enc": true,
+        "type": "audio/mpeg",
+        "name": "Olivera_Live_Zadar mix yourmt3 guitar.mp3"
+       },
+       "midi": {
+        "path": "runs/mp3tomidi-exp-20261120-2058/files/f0064.bin",
+        "enc": true,
+        "type": "audio/midi",
+        "name": "Olivera_Live_Zadar mix yourmt3 guitar.mid"
+       }
+      }
+     ]
+    },
+    {
+     "stem": "piano",
+     "rows": [
+      {
+       "label": "separated by BS-RoFormer",
+       "kind": "stem",
+       "audio": {
+        "path": "runs/mp3tomidi-exp-20261120-2058/files/f0066.bin",
+        "enc": true,
+        "type": "audio/mpeg",
+        "name": "Olivera_Live_Zadar bsroformer_sw piano.mp3"
+       },
+       "midi": null
+      },
+      {
+       "label": "separated by Demucs",
+       "kind": "stem",
+       "audio": {
+        "path": "runs/mp3tomidi-exp-20261120-2058/files/f0067.bin",
+        "enc": true,
+        "type": "audio/mpeg",
+        "name": "Olivera_Live_Zadar demucs_6s piano.mp3"
+       },
+       "midi": null
+      },
+      {
+       "label": "MIDI: BS-RoFormer \u2192 Basic Pitch",
+       "kind": "midi",
+       "best": false,
+       "audio": {
+        "path": "runs/mp3tomidi-exp-20261120-2058/files/f0069.bin",
+        "enc": true,
+        "type": "audio/mpeg",
+        "name": "Olivera_Live_Zadar bsroformer_sw basic_pitch piano.mp3"
+       },
+       "midi": {
+        "path": "runs/mp3tomidi-exp-20261120-2058/files/f0068.bin",
+        "enc": true,
+        "type": "audio/midi",
+        "name": "Olivera_Live_Zadar bsroformer_sw basic_pitch piano.mid"
+       }
+      },
+      {
+       "label": "MIDI: BS-RoFormer \u2192 piano model",
+       "kind": "midi",
+       "best": false,
+       "audio": {
+        "path": "runs/mp3tomidi-exp-20261120-2058/files/f0071.bin",
+        "enc": true,
+        "type": "audio/mpeg",
+        "name": "Olivera_Live_Zadar bsroformer_sw piano_transcription piano.mp3"
+       },
+       "midi": {
+        "path": "runs/mp3tomidi-exp-20261120-2058/files/f0070.bin",
+        "enc": true,
+        "type": "audio/midi",
+        "name": "Olivera_Live_Zadar bsroformer_sw piano_transcription piano.mid"
+       }
+      },
+      {
+       "label": "MIDI: BS-RoFormer \u2192 YourMT3",
+       "kind": "midi",
+       "best": false,
+       "audio": {
+        "path": "runs/mp3tomidi-exp-20261120-2058/files/f0073.bin",
+        "enc": true,
+        "type": "audio/mpeg",
+        "name": "Olivera_Live_Zadar bsroformer_sw yourmt3 piano.mp3"
+       },
+       "midi": {
+        "path": "runs/mp3tomidi-exp-20261120-2058/files/f0072.bin",
+        "enc": true,
+        "type": "audio/midi",
+        "name": "Olivera_Live_Zadar bsroformer_sw yourmt3 piano.mid"
+       }
+      },
+      {
+       "label": "MIDI: Demucs \u2192 Basic Pitch",
+       "kind": "midi",
+       "best": false,
+       "audio": {
+        "path": "runs/mp3tomidi-exp-20261120-2058/files/f0075.bin",
+        "enc": true,
+        "type": "audio/mpeg",
+        "name": "Olivera_Live_Zadar demucs_6s basic_pitch piano.mp3"
+       },
+       "midi": {
+        "path": "runs/mp3tomidi-exp-20261120-2058/files/f0074.bin",
+        "enc": true,
+        "type": "audio/midi",
+        "name": "Olivera_Live_Zadar demucs_6s basic_pitch piano.mid"
+       }
+      },
+      {
+       "label": "MIDI: Demucs \u2192 piano model",
+       "kind": "midi",
+       "best": false,
+       "audio": {
+        "path": "runs/mp3tomidi-exp-20261120-2058/files/f0077.bin",
+        "enc": true,
+        "type": "audio/mpeg",
+        "name": "Olivera_Live_Zadar demucs_6s piano_transcription piano.mp3"
+       },
+       "midi": {
+        "path": "runs/mp3tomidi-exp-20261120-2058/files/f0076.bin",
+        "enc": true,
+        "type": "audio/midi",
+        "name": "Olivera_Live_Zadar demucs_6s piano_transcription piano.mid"
+       }
+      },
+      {
+       "label": "MIDI: Demucs \u2192 YourMT3",
+       "kind": "midi",
+       "best": false,
+       "audio": {
+        "path": "runs/mp3tomidi-exp-20261120-2058/files/f0079.bin",
+        "enc": true,
+        "type": "audio/mpeg",
+        "name": "Olivera_Live_Zadar demucs_6s yourmt3 piano.mp3"
+       },
+       "midi": {
+        "path": "runs/mp3tomidi-exp-20261120-2058/files/f0078.bin",
+        "enc": true,
+        "type": "audio/midi",
+        "name": "Olivera_Live_Zadar demucs_6s yourmt3 piano.mid"
+       }
+      },
+      {
+       "label": "MIDI: whole song \u2192 YourMT3",
+       "kind": "midi",
+       "best": true,
+       "audio": {
+        "path": "runs/mp3tomidi-exp-20261120-2058/files/f0081.bin",
+        "enc": true,
+        "type": "audio/mpeg",
+        "name": "Olivera_Live_Zadar mix yourmt3 piano.mp3"
+       },
+       "midi": {
+        "path": "runs/mp3tomidi-exp-20261120-2058/files/f0080.bin",
+        "enc": true,
+        "type": "audio/midi",
+        "name": "Olivera_Live_Zadar mix yourmt3 piano.mid"
+       }
+      }
+     ]
+    },
+    {
+     "stem": "other",
+     "rows": [
+      {
+       "label": "separated by BS-RoFormer",
+       "kind": "stem",
+       "audio": {
+        "path": "runs/mp3tomidi-exp-20261120-2058/files/f0082.bin",
+        "enc": true,
+        "type": "audio/mpeg",
+        "name": "Olivera_Live_Zadar bsroformer_sw other.mp3"
+       },
+       "midi": null
+      },
+      {
+       "label": "separated by Demucs",
+       "kind": "stem",
+       "audio": {
+        "path": "runs/mp3tomidi-exp-20261120-2058/files/f0083.bin",
+        "enc": true,
+        "type": "audio/mpeg",
+        "name": "Olivera_Live_Zadar demucs_6s other.mp3"
+       },
+       "midi": null
+      },
+      {
+       "label": "MIDI: BS-RoFormer \u2192 Basic Pitch",
+       "kind": "midi",
+       "best": false,
+       "audio": {
+        "path": "runs/mp3tomidi-exp-20261120-2058/files/f0085.bin",
+        "enc": true,
+        "type": "audio/mpeg",
+        "name": "Olivera_Live_Zadar bsroformer_sw basic_pitch other.mp3"
+       },
+       "midi": {
+        "path": "runs/mp3tomidi-exp-20261120-2058/files/f0084.bin",
+        "enc": true,
+        "type": "audio/midi",
+        "name": "Olivera_Live_Zadar bsroformer_sw basic_pitch other.mid"
+       }
+      },
+      {
+       "label": "MIDI: BS-RoFormer \u2192 YourMT3",
+       "kind": "midi",
+       "best": false,
+       "audio": {
+        "path": "runs/mp3tomidi-exp-20261120-2058/files/f0087.bin",
+        "enc": true,
+        "type": "audio/mpeg",
+        "name": "Olivera_Live_Zadar bsroformer_sw yourmt3 other.mp3"
+       },
+       "midi": {
+        "path": "runs/mp3tomidi-exp-20261120-2058/files/f0086.bin",
+        "enc": true,
+        "type": "audio/midi",
+        "name": "Olivera_Live_Zadar bsroformer_sw yourmt3 other.mid"
+       }
+      },
+      {
+       "label": "MIDI: Demucs \u2192 Basic Pitch",
+       "kind": "midi",
+       "best": false,
+       "audio": {
+        "path": "runs/mp3tomidi-exp-20261120-2058/files/f0089.bin",
+        "enc": true,
+        "type": "audio/mpeg",
+        "name": "Olivera_Live_Zadar demucs_6s basic_pitch other.mp3"
+       },
+       "midi": {
+        "path": "runs/mp3tomidi-exp-20261120-2058/files/f0088.bin",
+        "enc": true,
+        "type": "audio/midi",
+        "name": "Olivera_Live_Zadar demucs_6s basic_pitch other.mid"
+       }
+      },
+      {
+       "label": "MIDI: Demucs \u2192 YourMT3",
+       "kind": "midi",
+       "best": false,
+       "audio": {
+        "path": "runs/mp3tomidi-exp-20261120-2058/files/f0091.bin",
+        "enc": true,
+        "type": "audio/mpeg",
+        "name": "Olivera_Live_Zadar demucs_6s yourmt3 other.mp3"
+       },
+       "midi": {
+        "path": "runs/mp3tomidi-exp-20261120-2058/files/f0090.bin",
+        "enc": true,
+        "type": "audio/midi",
+        "name": "Olivera_Live_Zadar demucs_6s yourmt3 other.mid"
+       }
+      },
+      {
+       "label": "MIDI: whole song \u2192 YourMT3",
+       "kind": "midi",
+       "best": true,
+       "audio": {
+        "path": "runs/mp3tomidi-exp-20261120-2058/files/f0093.bin",
+        "enc": true,
+        "type": "audio/mpeg",
+        "name": "Olivera_Live_Zadar mix yourmt3 other.mp3"
+       },
+       "midi": {
+        "path": "runs/mp3tomidi-exp-20261120-2058/files/f0092.bin",
+        "enc": true,
+        "type": "audio/midi",
+        "name": "Olivera_Live_Zadar mix yourmt3 other.mid"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
