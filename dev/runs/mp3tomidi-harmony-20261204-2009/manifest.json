@@ -1,0 +1,320 @@
+{
+ "id": "mp3tomidi-harmony-20261204-2009",
+ "kind": "experiment",
+ "summary": {
+  "run": "mp3tomidi-harmony",
+  "kind": "experiment",
+  "tracks": [
+   "Olivera_Live_Zadar",
+   "Track00001",
+   "Track00002",
+   "Track00003",
+   "Track00004",
+   "Track00005",
+   "Track00006",
+   "Track00007",
+   "Track00008",
+   "Track00009",
+   "Track00010",
+   "Track00011",
+   "Track00012",
+   "Track00013",
+   "Track00014",
+   "Track00015",
+   "Track00016",
+   "Track00017",
+   "Track00018",
+   "Track00019",
+   "Track00020"
+  ],
+  "rows": 399,
+  "failures": 0,
+  "usable": 199,
+  "seconds": 2780.1,
+  "missing": []
+ },
+ "built": "2026-12-04 20:17",
+ "report_html": "<h1>mp3tomidi report</h1>\n<h2>Failures</h2>\n<p>None.</p>\n<h2>Separation (BabySlakh, SI-SDR dB, mean over tracks; higher is better)</h2>\n<table><thead><tr><th>separator</th><th>vocals</th><th>drums</th><th>bass</th><th>guitar</th><th>piano</th><th>other</th></tr></thead><tbody><tr><td>bsroformer_sw</td><td>\u2013</td><td>15.25</td><td>10.67</td><td>-0.30</td><td>5.18</td><td>6.33</td></tr></tbody></table>\n<p>BabySlakh is 16 kHz audio upsampled for the separators, so absolute SDR is lower than on real recordings; the comparison is fair.</p>\n<h2>Transcription (BabySlakh, note onset F1, mean over tracks)</h2>\n<p><code>oracle</code> = the true stem (scores the transcriber alone); <code>mix</code> = the whole song, no separation. <code>v1</code> = after clean-up (min length, one note at a time for bass). <code>on+off</code> = onset and offset both right.</p>\n<h3>drums</h3>\n<table><thead><tr><th>source</th><th>transcriber</th><th>raw</th><th>v1</th><th>v1 on+off</th><th>tracks</th></tr></thead><tbody><tr><td>mix</td><td>yourmt3</td><td>0.952</td><td>0.952</td><td>\u2013</td><td>20</td></tr></tbody></table>\n<h3>bass</h3>\n<table><thead><tr><th>source</th><th>transcriber</th><th>raw</th><th>v1</th><th>v1 on+off</th><th>tracks</th></tr></thead><tbody><tr><td>mix</td><td>yourmt3</td><td>0.975</td><td>0.943</td><td>0.887</td><td>19</td></tr></tbody></table>\n<h3>guitar</h3>\n<table><thead><tr><th>source</th><th>transcriber</th><th>raw</th><th>v1</th><th>v1 on+off</th><th>tracks</th></tr></thead><tbody><tr><td>mix</td><td>yourmt3</td><td>0.867</td><td>0.867</td><td>0.772</td><td>20</td></tr></tbody></table>\n<h3>piano</h3>\n<table><thead><tr><th>source</th><th>transcriber</th><th>raw</th><th>v1</th><th>v1 on+off</th><th>tracks</th></tr></thead><tbody><tr><td>mix</td><td>yourmt3</td><td>0.899</td><td>0.899</td><td>0.662</td><td>20</td></tr></tbody></table>\n<h3>other</h3>\n<table><thead><tr><th>source</th><th>transcriber</th><th>raw</th><th>v1</th><th>v1 on+off</th><th>tracks</th></tr></thead><tbody><tr><td>mix</td><td>yourmt3</td><td>0.823</td><td>0.823</td><td>0.692</td><td>19</td></tr></tbody></table>\n<h2>Ground-truth corrections</h2>\n<p>BabySlakh sources whose audio sounds an octave away from their MIDI, decided per source from its own audio (&gt;= 90% of notes agreeing; slakh.octave_shift). Applied to basses only, where audio and transcribers agree; elsewhere (organs, the odd synth) it is ambiguous and the MIDI is kept.</p>\n<table><thead><tr><th>track</th><th>source</th><th>class</th><th>sounds</th><th>applied</th></tr></thead><tbody><tr><td>Track00001</td><td>S03</td><td>Bass</td><td>-12</td><td>yes</td></tr><tr><td>Track00001</td><td>S05</td><td>Organ</td><td>-12</td><td>no</td></tr><tr><td>Track00001</td><td>S09</td><td>Organ</td><td>-12</td><td>no</td></tr><tr><td>Track00001</td><td>S10</td><td>Organ</td><td>-12</td><td>no</td></tr><tr><td>Track00002</td><td>S01</td><td>Bass</td><td>-12</td><td>yes</td></tr><tr><td>Track00002</td><td>S02</td><td>Synth Lead</td><td>-12</td><td>no</td></tr><tr><td>Track00002</td><td>S08</td><td>Guitar</td><td>-12</td><td>no</td></tr><tr><td>Track00003</td><td>S01</td><td>Bass</td><td>-12</td><td>yes</td></tr><tr><td>Track00004</td><td>S01</td><td>Bass</td><td>-12</td><td>yes</td></tr><tr><td>Track00004</td><td>S03</td><td>Organ</td><td>-12</td><td>no</td></tr><tr><td>Track00005</td><td>S04</td><td>Bass</td><td>-12</td><td>yes</td></tr><tr><td>Track00005</td><td>S05</td><td>Chromatic Percussion</td><td>-12</td><td>no</td></tr><tr><td>Track00006</td><td>S03</td><td>Bass</td><td>-12</td><td>yes</td></tr><tr><td>Track00006</td><td>S07</td><td>Brass</td><td>-12</td><td>no</td></tr><tr><td>Track00006</td><td>S14</td><td>Chromatic Percussion</td><td>-12</td><td>no</td></tr><tr><td>Track00007</td><td>S02</td><td>Bass</td><td>-12</td><td>yes</td></tr><tr><td>Track00008</td><td>S00</td><td>Bass</td><td>-12</td><td>yes</td></tr><tr><td>Track00008</td><td>S06</td><td>Synth Pad</td><td>-12</td><td>no</td></tr><tr><td>Track00009</td><td>S06</td><td>Bass</td><td>-12</td><td>yes</td></tr><tr><td>Track00010</td><td>S00</td><td>Bass</td><td>-12</td><td>yes</td></tr><tr><td>Track00011</td><td>S01</td><td>Bass</td><td>-12</td><td>yes</td></tr><tr><td>Track00011</td><td>S06</td><td>Guitar</td><td>-12</td><td>no</td></tr><tr><td>Track00011</td><td>S07</td><td>Guitar</td><td>-12</td><td>no</td></tr><tr><td>Track00012</td><td>S05</td><td>Bass</td><td>-12</td><td>yes</td></tr><tr><td>Track00012</td><td>S10</td><td>Bass</td><td>-12</td><td>yes</td></tr><tr><td>Track00013</td><td>S00</td><td>Bass</td><td>-12</td><td>yes</td></tr><tr><td>Track00013</td><td>S01</td><td>Bass</td><td>-12</td><td>yes</td></tr><tr><td>Track00013</td><td>S04</td><td>Organ</td><td>-12</td><td>no</td></tr><tr><td>Track00013</td><td>S06</td><td>Synth Lead</td><td>-12</td><td>no</td></tr><tr><td>Track00014</td><td>S01</td><td>Bass</td><td>-12</td><td>yes</td></tr><tr><td>Track00015</td><td>S04</td><td>Bass</td><td>-12</td><td>yes</td></tr><tr><td>Track00016</td><td>S01</td><td>Bass</td><td>-12</td><td>yes</td></tr><tr><td>Track00016</td><td>S06</td><td>Brass</td><td>-12</td><td>no</td></tr><tr><td>Track00018</td><td>S00</td><td>Synth Lead</td><td>-12</td><td>no</td></tr><tr><td>Track00018</td><td>S02</td><td>Organ</td><td>-12</td><td>no</td></tr><tr><td>Track00018</td><td>S10</td><td>Synth Pad</td><td>-12</td><td>no</td></tr><tr><td>Track00018</td><td>S15</td><td>Bass</td><td>-12</td><td>yes</td></tr><tr><td>Track00018</td><td>S16</td><td>Bass</td><td>-12</td><td>yes</td></tr><tr><td>Track00019</td><td>S08</td><td>Bass</td><td>-12</td><td>yes</td></tr><tr><td>Track00019</td><td>S13</td><td>Synth Lead</td><td>-12</td><td>no</td></tr><tr><td>Track00020</td><td>S01</td><td>Bass</td><td>-12</td><td>yes</td></tr><tr><td>Track00020</td><td>S02</td><td>Synth Pad</td><td>-12</td><td>no</td></tr></tbody></table>\n<h2>Cost (T4 session)</h2>\n<p>basic_pitch and drums_onset run on the CPU; the rest on one T4 each.</p>\n<table><thead><tr><th>stage</th><th>backend</th><th>jobs</th><th>seconds per audio minute</th><th>peak GPU GB</th></tr></thead><tbody><tr><td>separation</td><td>bsroformer_sw</td><td>21</td><td>12.9</td><td>\u2013</td></tr><tr><td>transcription</td><td>basic_pitch</td><td>9</td><td>1.8</td><td>\u2013</td></tr><tr><td>transcription</td><td>yourmt3</td><td>30</td><td>7.1</td><td>5.01</td></tr></tbody></table>\n<h2>Your songs (listen in <code>out/&lt;song&gt;/&lt;source&gt;/&lt;transcriber&gt;/preview/</code>)</h2>\n<ul><li><strong>Olivera_Live_Zadar</strong> \u2014 bsroformer_sw/basic_pitch: vocals 271</li><li><strong>Olivera_Live_Zadar</strong> \u2014 bsroformer_sw/yourmt3: vocals 392</li><li><strong>Olivera_Live_Zadar</strong> \u2014 mix/yourmt3: drums 585, bass 118, guitar 1724, piano 1981, other 1319</li></ul>\n<h2>Suggested <code>choose</code> for configs/default.yaml</h2>\n<p>Best per stem on BabySlakh (v1 onset F1). Vocals have no ground truth there: pick them by ear from the song previews.</p>\n<pre><code>choose:\n  drums: mix/yourmt3   # F1 0.952\n  bass: mix/yourmt3   # F1 0.943\n  guitar: mix/yourmt3   # F1 0.867\n  piano: mix/yourmt3   # F1 0.899\n  other: mix/yourmt3   # F1 0.823</code></pre>\n<h1>Does the musician brain help?</h1>\n<p>Tuned on 10 songs (Track00001\u2026), judged on 10 held-out songs (Track00011\u2026). Note-onset F1, mean over songs. A rule is accepted when it beats v1 on both halves.</p>\n<table><thead><tr><th>source \u2192 transcriber</th><th>stem</th><th>raw</th><th>v1</th><th>v1+H1</th><th>v1+H2</th><th>H1 thresholds</th><th>accepted</th></tr></thead><tbody><tr><td>mix \u2192 yourmt3</td><td>bass</td><td>0.981</td><td>0.913</td><td>0.913</td><td>0.897</td><td>&lt; 60 ms &amp; vel &lt; 40</td><td>\u2013</td></tr><tr><td>mix \u2192 yourmt3</td><td>guitar</td><td>0.884</td><td>0.884</td><td>0.884</td><td>\u2013</td><td>&lt; 60 ms &amp; vel &lt; 128</td><td>\u2013</td></tr><tr><td>mix \u2192 yourmt3</td><td>other</td><td>0.817</td><td>0.817</td><td>0.817</td><td>\u2013</td><td>&lt; 60 ms &amp; vel &lt; 40</td><td>\u2013</td></tr><tr><td>mix \u2192 yourmt3</td><td>piano</td><td>0.916</td><td>0.916</td><td>0.916</td><td>\u2013</td><td>&lt; 60 ms &amp; vel &lt; 40</td><td>\u2013</td></tr></tbody></table>\n<p>Scores above are on the held-out songs; tune.json has both halves.</p>\n<h2>Accepted for configs/default.yaml (postprocess.harmony)</h2>\n<pre><code>{} (nothing helped)</code></pre>\n<h2>Main key found per song</h2>\n<p>Track00001: C, Track00002: Dm, Track00003: G, Track00004: F, Track00005: D, Track00006: F, Track00007: Am, Track00008: D, Track00009: A, Track00010: G, Track00011: D, Track00012: F, Track00013: G, Track00014: G, Track00015: A, Track00016: Eb, Track00017: G, Track00018: Eb, Track00019: Eb, Track00020: D</p>\n<p>Took 163.9 s. Vocals are not scored: BabySlakh has no vocals.</p>",
+ "songs": [
+  {
+   "title": "Olivera Live Zadar",
+   "encrypted": true,
+   "original": {
+    "path": "runs/mp3tomidi-harmony-20261204-2009/files/f0001.bin",
+    "enc": true,
+    "type": "audio/mpeg",
+    "name": "Olivera_Live_Zadar.mp3"
+   },
+   "chords": {
+    "path": "runs/mp3tomidi-harmony-20261204-2009/files/f0002.bin",
+    "enc": true,
+    "type": "application/json",
+    "name": "Olivera_Live_Zadar chords.json"
+   },
+   "full": [
+    {
+     "label": "BS-RoFormer \u2192 Basic Pitch",
+     "audio": {
+      "path": "runs/mp3tomidi-harmony-20261204-2009/files/f0003.bin",
+      "enc": true,
+      "type": "audio/mpeg",
+      "name": "Olivera_Live_Zadar bsroformer_sw basic_pitch.mp3"
+     },
+     "midi": {
+      "path": "runs/mp3tomidi-harmony-20261204-2009/files/f0004.bin",
+      "enc": true,
+      "type": "audio/midi",
+      "name": "Olivera_Live_Zadar bsroformer_sw basic_pitch.mid"
+     }
+    },
+    {
+     "label": "BS-RoFormer \u2192 YourMT3",
+     "audio": {
+      "path": "runs/mp3tomidi-harmony-20261204-2009/files/f0005.bin",
+      "enc": true,
+      "type": "audio/mpeg",
+      "name": "Olivera_Live_Zadar bsroformer_sw yourmt3.mp3"
+     },
+     "midi": {
+      "path": "runs/mp3tomidi-harmony-20261204-2009/files/f0006.bin",
+      "enc": true,
+      "type": "audio/midi",
+      "name": "Olivera_Live_Zadar bsroformer_sw yourmt3.mid"
+     }
+    },
+    {
+     "label": "whole song \u2192 YourMT3",
+     "audio": {
+      "path": "runs/mp3tomidi-harmony-20261204-2009/files/f0007.bin",
+      "enc": true,
+      "type": "audio/mpeg",
+      "name": "Olivera_Live_Zadar mix yourmt3.mp3"
+     },
+     "midi": {
+      "path": "runs/mp3tomidi-harmony-20261204-2009/files/f0008.bin",
+      "enc": true,
+      "type": "audio/midi",
+      "name": "Olivera_Live_Zadar mix yourmt3.mid"
+     }
+    }
+   ],
+   "stems": [
+    {
+     "stem": "vocals",
+     "rows": [
+      {
+       "label": "separated by BS-RoFormer",
+       "kind": "stem",
+       "audio": {
+        "path": "runs/mp3tomidi-harmony-20261204-2009/files/f0009.bin",
+        "enc": true,
+        "type": "audio/mpeg",
+        "name": "Olivera_Live_Zadar bsroformer_sw vocals.mp3"
+       },
+       "midi": null
+      },
+      {
+       "label": "MIDI: BS-RoFormer \u2192 Basic Pitch",
+       "kind": "midi",
+       "best": false,
+       "audio": {
+        "path": "runs/mp3tomidi-harmony-20261204-2009/files/f0011.bin",
+        "enc": true,
+        "type": "audio/mpeg",
+        "name": "Olivera_Live_Zadar bsroformer_sw basic_pitch vocals.mp3"
+       },
+       "midi": {
+        "path": "runs/mp3tomidi-harmony-20261204-2009/files/f0010.bin",
+        "enc": true,
+        "type": "audio/midi",
+        "name": "Olivera_Live_Zadar bsroformer_sw basic_pitch vocals.mid"
+       }
+      },
+      {
+       "label": "MIDI: BS-RoFormer \u2192 YourMT3",
+       "kind": "midi",
+       "best": false,
+       "audio": {
+        "path": "runs/mp3tomidi-harmony-20261204-2009/files/f0013.bin",
+        "enc": true,
+        "type": "audio/mpeg",
+        "name": "Olivera_Live_Zadar bsroformer_sw yourmt3 vocals.mp3"
+       },
+       "midi": {
+        "path": "runs/mp3tomidi-harmony-20261204-2009/files/f0012.bin",
+        "enc": true,
+        "type": "audio/midi",
+        "name": "Olivera_Live_Zadar bsroformer_sw yourmt3 vocals.mid"
+       }
+      }
+     ]
+    },
+    {
+     "stem": "drums",
+     "rows": [
+      {
+       "label": "separated by BS-RoFormer",
+       "kind": "stem",
+       "audio": {
+        "path": "runs/mp3tomidi-harmony-20261204-2009/files/f0014.bin",
+        "enc": true,
+        "type": "audio/mpeg",
+        "name": "Olivera_Live_Zadar bsroformer_sw drums.mp3"
+       },
+       "midi": null
+      },
+      {
+       "label": "MIDI: whole song \u2192 YourMT3",
+       "kind": "midi",
+       "best": true,
+       "audio": {
+        "path": "runs/mp3tomidi-harmony-20261204-2009/files/f0016.bin",
+        "enc": true,
+        "type": "audio/mpeg",
+        "name": "Olivera_Live_Zadar mix yourmt3 drums.mp3"
+       },
+       "midi": {
+        "path": "runs/mp3tomidi-harmony-20261204-2009/files/f0015.bin",
+        "enc": true,
+        "type": "audio/midi",
+        "name": "Olivera_Live_Zadar mix yourmt3 drums.mid"
+       }
+      }
+     ]
+    },
+    {
+     "stem": "bass",
+     "rows": [
+      {
+       "label": "separated by BS-RoFormer",
+       "kind": "stem",
+       "audio": {
+        "path": "runs/mp3tomidi-harmony-20261204-2009/files/f0017.bin",
+        "enc": true,
+        "type": "audio/mpeg",
+        "name": "Olivera_Live_Zadar bsroformer_sw bass.mp3"
+       },
+       "midi": null
+      },
+      {
+       "label": "MIDI: whole song \u2192 YourMT3",
+       "kind": "midi",
+       "best": true,
+       "audio": {
+        "path": "runs/mp3tomidi-harmony-20261204-2009/files/f0019.bin",
+        "enc": true,
+        "type": "audio/mpeg",
+        "name": "Olivera_Live_Zadar mix yourmt3 bass.mp3"
+       },
+       "midi": {
+        "path": "runs/mp3tomidi-harmony-20261204-2009/files/f0018.bin",
+        "enc": true,
+        "type": "audio/midi",
+        "name": "Olivera_Live_Zadar mix yourmt3 bass.mid"
+       }
+      }
+     ]
+    },
+    {
+     "stem": "guitar",
+     "rows": [
+      {
+       "label": "separated by BS-RoFormer",
+       "kind": "stem",
+       "audio": {
+        "path": "runs/mp3tomidi-harmony-20261204-2009/files/f0020.bin",
+        "enc": true,
+        "type": "audio/mpeg",
+        "name": "Olivera_Live_Zadar bsroformer_sw guitar.mp3"
+       },
+       "midi": null
+      },
+      {
+       "label": "MIDI: whole song \u2192 YourMT3",
+       "kind": "midi",
+       "best": true,
+       "audio": {
+        "path": "runs/mp3tomidi-harmony-20261204-2009/files/f0022.bin",
+        "enc": true,
+        "type": "audio/mpeg",
+        "name": "Olivera_Live_Zadar mix yourmt3 guitar.mp3"
+       },
+       "midi": {
+        "path": "runs/mp3tomidi-harmony-20261204-2009/files/f0021.bin",
+        "enc": true,
+        "type": "audio/midi",
+        "name": "Olivera_Live_Zadar mix yourmt3 guitar.mid"
+       }
+      }
+     ]
+    },
+    {
+     "stem": "piano",
+     "rows": [
+      {
+       "label": "separated by BS-RoFormer",
+       "kind": "stem",
+       "audio": {
+        "path": "runs/mp3tomidi-harmony-20261204-2009/files/f0023.bin",
+        "enc": true,
+        "type": "audio/mpeg",
+        "name": "Olivera_Live_Zadar bsroformer_sw piano.mp3"
+       },
+       "midi": null
+      },
+      {
+       "label": "MIDI: whole song \u2192 YourMT3",
+       "kind": "midi",
+       "best": true,
+       "audio": {
+        "path": "runs/mp3tomidi-harmony-20261204-2009/files/f0025.bin",
+        "enc": true,
+        "type": "audio/mpeg",
+        "name": "Olivera_Live_Zadar mix yourmt3 piano.mp3"
+       },
+       "midi": {
+        "path": "runs/mp3tomidi-harmony-20261204-2009/files/f0024.bin",
+        "enc": true,
+        "type": "audio/midi",
+        "name": "Olivera_Live_Zadar mix yourmt3 piano.mid"
+       }
+      }
+     ]
+    },
+    {
+     "stem": "other",
+     "rows": [
+      {
+       "label": "separated by BS-RoFormer",
+       "kind": "stem",
+       "audio": {
+        "path": "runs/mp3tomidi-harmony-20261204-2009/files/f0026.bin",
+        "enc": true,
+        "type": "audio/mpeg",
+        "name": "Olivera_Live_Zadar bsroformer_sw other.mp3"
+       },
+       "midi": null
+      },
+      {
+       "label": "MIDI: whole song \u2192 YourMT3",
+       "kind": "midi",
+       "best": true,
+       "audio": {
+        "path": "runs/mp3tomidi-harmony-20261204-2009/files/f0028.bin",
+        "enc": true,
+        "type": "audio/mpeg",
+        "name": "Olivera_Live_Zadar mix yourmt3 other.mp3"
+       },
+       "midi": {
+        "path": "runs/mp3tomidi-harmony-20261204-2009/files/f0027.bin",
+        "enc": true,
+        "type": "audio/midi",
+        "name": "Olivera_Live_Zadar mix yourmt3 other.mid"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
