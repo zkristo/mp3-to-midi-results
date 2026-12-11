@@ -249,16 +249,16 @@ function songView(song) {
 
   sec.append(el("h3", {}, "Per instrument"),
     el("p", { class: "muted" }, "The separated stem first, then the MIDI made from it by " +
-      "each model. “best on BabySlakh” marks the highest note-onset F1 there."));
+      "each model. “our pick” marks what `mp3tomidi run` uses, chosen on RWC-P (98 real pop songs)."));
   for (const s of song.stems) {
     sec.append(el("div", { class: "card stem" },
       el("h3", {}, el("span", { class: "stem-name" }, s.stem),
          s.stem === "vocals" ? el("span", { class: "note" },
-           "no ground truth (BabySlakh has no vocals): judge by ear") : null),
+           "on RWC-P's real singing: YourMT3 0.558, Basic Pitch 0.326 (onset F1)") : null),
       s.rows.map((r) =>
         el("div", { class: `row ${r.kind === "stem" ? "stem-audio" : ""}` },
           el("span", { class: "label" }, r.label,
-             r.best ? el("span", { class: "badge" }, "best on BabySlakh") : null),
+             r.best ? el("span", { class: "badge" }, "our pick") : null),
           player(r.audio), download(r.midi)))));
   }
   return sec;
