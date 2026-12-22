@@ -7,7 +7,7 @@
    "Olivera_Live_Zadar"
   ]
  },
- "built": "2026-12-22 22:32",
+ "built": "2026-12-22 23:13",
  "report_html": "<h1>Side by side</h1>\n<h2>Olivera Live Zadar</h2>\n<table><thead><tr><th>part</th><th>1. Tool today</th><th>notes</th><th>2. Best models</th><th>notes</th><th>3. Best models + cleanup</th><th>notes</th></tr></thead><tbody><tr><td>vocals</td><td>BS-RoFormer \u2192 YourMT3</td><td>392</td><td>BS-RoFormer \u2192 GAME</td><td>363</td><td>BS-RoFormer \u2192 GAME + brain</td><td>281</td></tr><tr><td>drums</td><td>whole song \u2192 YourMT3</td><td>585</td><td>BS-RoFormer \u2192 ADTOF</td><td>296</td><td>BS-RoFormer \u2192 ADTOF</td><td>296</td></tr><tr><td>bass</td><td>whole song \u2192 YourMT3</td><td>125</td><td>BS-RoFormer \u2192 MuScriptor</td><td>577</td><td>BS-RoFormer \u2192 MuScriptor + brain</td><td>302</td></tr><tr><td>guitar</td><td>whole song \u2192 YourMT3</td><td>1724</td><td>BS-RoFormer \u2192 MuScriptor</td><td>3522</td><td>BS-RoFormer \u2192 MuScriptor + brain</td><td>2184</td></tr><tr><td>piano</td><td>whole song \u2192 YourMT3</td><td>1981</td><td>BS-RoFormer \u2192 Transkun</td><td>1637</td><td>BS-RoFormer \u2192 Transkun + brain</td><td>1690</td></tr><tr><td>other</td><td>whole song \u2192 YourMT3</td><td>1319</td><td>BS-RoFormer \u2192 YourMT3</td><td>103</td><td>BS-RoFormer \u2192 YourMT3 + brain</td><td>428</td></tr></tbody></table>",
  "songs": [
   {
