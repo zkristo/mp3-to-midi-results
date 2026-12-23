@@ -7,8 +7,8 @@
    "Olivera_Live_Zadar"
   ]
  },
- "built": "2026-12-22 23:13",
- "report_html": "<h1>Side by side</h1>\n<h2>Olivera Live Zadar</h2>\n<table><thead><tr><th>part</th><th>1. Tool today</th><th>notes</th><th>2. Best models</th><th>notes</th><th>3. Best models + cleanup</th><th>notes</th></tr></thead><tbody><tr><td>vocals</td><td>BS-RoFormer \u2192 YourMT3</td><td>392</td><td>BS-RoFormer \u2192 GAME</td><td>363</td><td>BS-RoFormer \u2192 GAME + brain</td><td>281</td></tr><tr><td>drums</td><td>whole song \u2192 YourMT3</td><td>585</td><td>BS-RoFormer \u2192 ADTOF</td><td>296</td><td>BS-RoFormer \u2192 ADTOF</td><td>296</td></tr><tr><td>bass</td><td>whole song \u2192 YourMT3</td><td>125</td><td>BS-RoFormer \u2192 MuScriptor</td><td>577</td><td>BS-RoFormer \u2192 MuScriptor + brain</td><td>302</td></tr><tr><td>guitar</td><td>whole song \u2192 YourMT3</td><td>1724</td><td>BS-RoFormer \u2192 MuScriptor</td><td>3522</td><td>BS-RoFormer \u2192 MuScriptor + brain</td><td>2184</td></tr><tr><td>piano</td><td>whole song \u2192 YourMT3</td><td>1981</td><td>BS-RoFormer \u2192 Transkun</td><td>1637</td><td>BS-RoFormer \u2192 Transkun + brain</td><td>1690</td></tr><tr><td>other</td><td>whole song \u2192 YourMT3</td><td>1319</td><td>BS-RoFormer \u2192 YourMT3</td><td>103</td><td>BS-RoFormer \u2192 YourMT3 + brain</td><td>428</td></tr></tbody></table>",
+ "built": "2026-12-23 02:50",
+ "report_html": "<h1>Side by side</h1>\n<h2>Olivera Live Zadar</h2>\n<table><thead><tr><th>part</th><th>1. 1. Tool today</th><th>notes</th><th>2. 2. Best models</th><th>notes</th><th>3. 3. Best models + cleanup</th><th>notes</th></tr></thead><tbody><tr><td>vocals</td><td>BS-RoFormer \u2192 YourMT3</td><td>392</td><td>BS-RoFormer \u2192 GAME</td><td>363</td><td>BS-RoFormer \u2192 GAME + brain</td><td>281</td></tr><tr><td>drums</td><td>whole song \u2192 YourMT3</td><td>585</td><td>BS-RoFormer \u2192 ADTOF</td><td>296</td><td>BS-RoFormer \u2192 ADTOF</td><td>296</td></tr><tr><td>bass</td><td>whole song \u2192 YourMT3</td><td>125</td><td>BS-RoFormer \u2192 MuScriptor</td><td>577</td><td>BS-RoFormer \u2192 MuScriptor + brain</td><td>302</td></tr><tr><td>guitar</td><td>whole song \u2192 YourMT3</td><td>1724</td><td>BS-RoFormer \u2192 MuScriptor</td><td>3522</td><td>BS-RoFormer \u2192 MuScriptor + brain</td><td>2184</td></tr><tr><td>piano</td><td>whole song \u2192 YourMT3</td><td>1981</td><td>BS-RoFormer \u2192 Transkun</td><td>1637</td><td>BS-RoFormer \u2192 Transkun + brain</td><td>1690</td></tr><tr><td>other</td><td>whole song \u2192 YourMT3</td><td>1319</td><td>BS-RoFormer \u2192 YourMT3</td><td>103</td><td>BS-RoFormer \u2192 YourMT3 + brain</td><td>428</td></tr></tbody></table>",
  "songs": [
   {
    "title": "Olivera Live Zadar",
@@ -27,48 +27,48 @@
    },
    "full": [
     {
-     "label": "1. Tool today",
+     "label": "1. 1. Tool today",
      "audio": {
       "path": "runs/mp3tomidi-best-20261222-2229-polished-side-by-side/files/f0003.bin",
       "enc": true,
       "type": "audio/mpeg",
-      "name": "Olivera_Live_Zadar 1. Tool today tool.mp3"
+      "name": "Olivera_Live_Zadar 1. 1. Tool today tool.mp3"
      },
      "midi": {
       "path": "runs/mp3tomidi-best-20261222-2229-polished-side-by-side/files/f0004.bin",
       "enc": true,
       "type": "audio/midi",
-      "name": "Olivera_Live_Zadar 1. Tool today tool.mid"
+      "name": "Olivera_Live_Zadar 1. 1. Tool today tool.mid"
      }
     },
     {
-     "label": "2. Best models",
+     "label": "2. 2. Best models",
      "audio": {
       "path": "runs/mp3tomidi-best-20261222-2229-polished-side-by-side/files/f0005.bin",
       "enc": true,
       "type": "audio/mpeg",
-      "name": "Olivera_Live_Zadar 2. Best models tool.mp3"
+      "name": "Olivera_Live_Zadar 2. 2. Best models tool.mp3"
      },
      "midi": {
       "path": "runs/mp3tomidi-best-20261222-2229-polished-side-by-side/files/f0006.bin",
       "enc": true,
       "type": "audio/midi",
-      "name": "Olivera_Live_Zadar 2. Best models tool.mid"
+      "name": "Olivera_Live_Zadar 2. 2. Best models tool.mid"
      }
     },
     {
-     "label": "3. Best models + cleanup",
+     "label": "3. 3. Best models + cleanup",
      "audio": {
       "path": "runs/mp3tomidi-best-20261222-2229-polished-side-by-side/files/f0007.bin",
       "enc": true,
       "type": "audio/mpeg",
-      "name": "Olivera_Live_Zadar 3. Best models + cleanup tool.mp3"
+      "name": "Olivera_Live_Zadar 3. 3. Best models + cleanup tool.mp3"
      },
      "midi": {
       "path": "runs/mp3tomidi-best-20261222-2229-polished-side-by-side/files/f0008.bin",
       "enc": true,
       "type": "audio/midi",
-      "name": "Olivera_Live_Zadar 3. Best models + cleanup tool.mid"
+      "name": "Olivera_Live_Zadar 3. 3. Best models + cleanup tool.mid"
      }
     }
    ],
@@ -88,54 +88,54 @@
        "midi": null
       },
       {
-       "label": "MIDI: 1. Tool today",
+       "label": "MIDI: 1. 1. Tool today",
        "kind": "midi",
        "best": false,
        "audio": {
         "path": "runs/mp3tomidi-best-20261222-2229-polished-side-by-side/files/f0011.bin",
         "enc": true,
         "type": "audio/mpeg",
-        "name": "Olivera_Live_Zadar 1. Tool today tool vocals.mp3"
+        "name": "Olivera_Live_Zadar 1. 1. Tool today tool vocals.mp3"
        },
        "midi": {
         "path": "runs/mp3tomidi-best-20261222-2229-polished-side-by-side/files/f0010.bin",
         "enc": true,
         "type": "audio/midi",
-        "name": "Olivera_Live_Zadar 1. Tool today tool vocals.mid"
+        "name": "Olivera_Live_Zadar 1. 1. Tool today tool vocals.mid"
        }
       },
       {
-       "label": "MIDI: 2. Best models",
+       "label": "MIDI: 2. 2. Best models",
        "kind": "midi",
        "best": false,
        "audio": {
         "path": "runs/mp3tomidi-best-20261222-2229-polished-side-by-side/files/f0013.bin",
         "enc": true,
         "type": "audio/mpeg",
-        "name": "Olivera_Live_Zadar 2. Best models tool vocals.mp3"
+        "name": "Olivera_Live_Zadar 2. 2. Best models tool vocals.mp3"
        },
        "midi": {
         "path": "runs/mp3tomidi-best-20261222-2229-polished-side-by-side/files/f0012.bin",
         "enc": true,
         "type": "audio/midi",
-        "name": "Olivera_Live_Zadar 2. Best models tool vocals.mid"
+        "name": "Olivera_Live_Zadar 2. 2. Best models tool vocals.mid"
        }
       },
       {
-       "label": "MIDI: 3. Best models + cleanup",
+       "label": "MIDI: 3. 3. Best models + cleanup",
        "kind": "midi",
        "best": false,
        "audio": {
         "path": "runs/mp3tomidi-best-20261222-2229-polished-side-by-side/files/f0015.bin",
         "enc": true,
         "type": "audio/mpeg",
-        "name": "Olivera_Live_Zadar 3. Best models + cleanup tool vocals.mp3"
+        "name": "Olivera_Live_Zadar 3. 3. Best models + cleanup tool vocals.mp3"
        },
        "midi": {
         "path": "runs/mp3tomidi-best-20261222-2229-polished-side-by-side/files/f0014.bin",
         "enc": true,
         "type": "audio/midi",
-        "name": "Olivera_Live_Zadar 3. Best models + cleanup tool vocals.mid"
+        "name": "Olivera_Live_Zadar 3. 3. Best models + cleanup tool vocals.mid"
        }
       }
      ]
@@ -155,54 +155,54 @@
        "midi": null
       },
       {
-       "label": "MIDI: 1. Tool today",
+       "label": "MIDI: 1. 1. Tool today",
        "kind": "midi",
        "best": false,
        "audio": {
         "path": "runs/mp3tomidi-best-20261222-2229-polished-side-by-side/files/f0018.bin",
         "enc": true,
         "type": "audio/mpeg",
-        "name": "Olivera_Live_Zadar 1. Tool today tool drums.mp3"
+        "name": "Olivera_Live_Zadar 1. 1. Tool today tool drums.mp3"
        },
        "midi": {
         "path": "runs/mp3tomidi-best-20261222-2229-polished-side-by-side/files/f0017.bin",
         "enc": true,
         "type": "audio/midi",
-        "name": "Olivera_Live_Zadar 1. Tool today tool drums.mid"
+        "name": "Olivera_Live_Zadar 1. 1. Tool today tool drums.mid"
        }
       },
       {
-       "label": "MIDI: 2. Best models",
+       "label": "MIDI: 2. 2. Best models",
        "kind": "midi",
        "best": false,
        "audio": {
         "path": "runs/mp3tomidi-best-20261222-2229-polished-side-by-side/files/f0020.bin",
         "enc": true,
         "type": "audio/mpeg",
-        "name": "Olivera_Live_Zadar 2. Best models tool drums.mp3"
+        "name": "Olivera_Live_Zadar 2. 2. Best models tool drums.mp3"
        },
        "midi": {
         "path": "runs/mp3tomidi-best-20261222-2229-polished-side-by-side/files/f0019.bin",
         "enc": true,
         "type": "audio/midi",
-        "name": "Olivera_Live_Zadar 2. Best models tool drums.mid"
+        "name": "Olivera_Live_Zadar 2. 2. Best models tool drums.mid"
        }
       },
       {
-       "label": "MIDI: 3. Best models + cleanup",
+       "label": "MIDI: 3. 3. Best models + cleanup",
        "kind": "midi",
        "best": false,
        "audio": {
         "path": "runs/mp3tomidi-best-20261222-2229-polished-side-by-side/files/f0022.bin",
         "enc": true,
         "type": "audio/mpeg",
-        "name": "Olivera_Live_Zadar 3. Best models + cleanup tool drums.mp3"
+        "name": "Olivera_Live_Zadar 3. 3. Best models + cleanup tool drums.mp3"
        },
        "midi": {
         "path": "runs/mp3tomidi-best-20261222-2229-polished-side-by-side/files/f0021.bin",
         "enc": true,
         "type": "audio/midi",
-        "name": "Olivera_Live_Zadar 3. Best models + cleanup tool drums.mid"
+        "name": "Olivera_Live_Zadar 3. 3. Best models + cleanup tool drums.mid"
        }
       }
      ]
@@ -222,54 +222,54 @@
        "midi": null
       },
       {
-       "label": "MIDI: 1. Tool today",
+       "label": "MIDI: 1. 1. Tool today",
        "kind": "midi",
        "best": false,
        "audio": {
         "path": "runs/mp3tomidi-best-20261222-2229-polished-side-by-side/files/f0025.bin",
         "enc": true,
         "type": "audio/mpeg",
-        "name": "Olivera_Live_Zadar 1. Tool today tool bass.mp3"
+        "name": "Olivera_Live_Zadar 1. 1. Tool today tool bass.mp3"
        },
        "midi": {
         "path": "runs/mp3tomidi-best-20261222-2229-polished-side-by-side/files/f0024.bin",
         "enc": true,
         "type": "audio/midi",
-        "name": "Olivera_Live_Zadar 1. Tool today tool bass.mid"
+        "name": "Olivera_Live_Zadar 1. 1. Tool today tool bass.mid"
        }
       },
       {
-       "label": "MIDI: 2. Best models",
+       "label": "MIDI: 2. 2. Best models",
        "kind": "midi",
        "best": false,
        "audio": {
         "path": "runs/mp3tomidi-best-20261222-2229-polished-side-by-side/files/f0027.bin",
         "enc": true,
         "type": "audio/mpeg",
-        "name": "Olivera_Live_Zadar 2. Best models tool bass.mp3"
+        "name": "Olivera_Live_Zadar 2. 2. Best models tool bass.mp3"
        },
        "midi": {
         "path": "runs/mp3tomidi-best-20261222-2229-polished-side-by-side/files/f0026.bin",
         "enc": true,
         "type": "audio/midi",
-        "name": "Olivera_Live_Zadar 2. Best models tool bass.mid"
+        "name": "Olivera_Live_Zadar 2. 2. Best models tool bass.mid"
        }
       },
       {
-       "label": "MIDI: 3. Best models + cleanup",
+       "label": "MIDI: 3. 3. Best models + cleanup",
        "kind": "midi",
        "best": false,
        "audio": {
         "path": "runs/mp3tomidi-best-20261222-2229-polished-side-by-side/files/f0029.bin",
         "enc": true,
         "type": "audio/mpeg",
-        "name": "Olivera_Live_Zadar 3. Best models + cleanup tool bass.mp3"
+        "name": "Olivera_Live_Zadar 3. 3. Best models + cleanup tool bass.mp3"
        },
        "midi": {
         "path": "runs/mp3tomidi-best-20261222-2229-polished-side-by-side/files/f0028.bin",
         "enc": true,
         "type": "audio/midi",
-        "name": "Olivera_Live_Zadar 3. Best models + cleanup tool bass.mid"
+        "name": "Olivera_Live_Zadar 3. 3. Best models + cleanup tool bass.mid"
        }
       }
      ]
@@ -289,54 +289,54 @@
        "midi": null
       },
       {
-       "label": "MIDI: 1. Tool today",
+       "label": "MIDI: 1. 1. Tool today",
        "kind": "midi",
        "best": false,
        "audio": {
         "path": "runs/mp3tomidi-best-20261222-2229-polished-side-by-side/files/f0032.bin",
         "enc": true,
         "type": "audio/mpeg",
-        "name": "Olivera_Live_Zadar 1. Tool today tool guitar.mp3"
+        "name": "Olivera_Live_Zadar 1. 1. Tool today tool guitar.mp3"
        },
        "midi": {
         "path": "runs/mp3tomidi-best-20261222-2229-polished-side-by-side/files/f0031.bin",
         "enc": true,
         "type": "audio/midi",
-        "name": "Olivera_Live_Zadar 1. Tool today tool guitar.mid"
+        "name": "Olivera_Live_Zadar 1. 1. Tool today tool guitar.mid"
        }
       },
       {
-       "label": "MIDI: 2. Best models",
+       "label": "MIDI: 2. 2. Best models",
        "kind": "midi",
        "best": false,
        "audio": {
         "path": "runs/mp3tomidi-best-20261222-2229-polished-side-by-side/files/f0034.bin",
         "enc": true,
         "type": "audio/mpeg",
-        "name": "Olivera_Live_Zadar 2. Best models tool guitar.mp3"
+        "name": "Olivera_Live_Zadar 2. 2. Best models tool guitar.mp3"
        },
        "midi": {
         "path": "runs/mp3tomidi-best-20261222-2229-polished-side-by-side/files/f0033.bin",
         "enc": true,
         "type": "audio/midi",
-        "name": "Olivera_Live_Zadar 2. Best models tool guitar.mid"
+        "name": "Olivera_Live_Zadar 2. 2. Best models tool guitar.mid"
        }
       },
       {
-       "label": "MIDI: 3. Best models + cleanup",
+       "label": "MIDI: 3. 3. Best models + cleanup",
        "kind": "midi",
        "best": false,
        "audio": {
         "path": "runs/mp3tomidi-best-20261222-2229-polished-side-by-side/files/f0036.bin",
         "enc": true,
         "type": "audio/mpeg",
-        "name": "Olivera_Live_Zadar 3. Best models + cleanup tool guitar.mp3"
+        "name": "Olivera_Live_Zadar 3. 3. Best models + cleanup tool guitar.mp3"
        },
        "midi": {
         "path": "runs/mp3tomidi-best-20261222-2229-polished-side-by-side/files/f0035.bin",
         "enc": true,
         "type": "audio/midi",
-        "name": "Olivera_Live_Zadar 3. Best models + cleanup tool guitar.mid"
+        "name": "Olivera_Live_Zadar 3. 3. Best models + cleanup tool guitar.mid"
        }
       }
      ]
@@ -356,54 +356,54 @@
        "midi": null
       },
       {
-       "label": "MIDI: 1. Tool today",
+       "label": "MIDI: 1. 1. Tool today",
        "kind": "midi",
        "best": false,
        "audio": {
         "path": "runs/mp3tomidi-best-20261222-2229-polished-side-by-side/files/f0039.bin",
         "enc": true,
         "type": "audio/mpeg",
-        "name": "Olivera_Live_Zadar 1. Tool today tool piano.mp3"
+        "name": "Olivera_Live_Zadar 1. 1. Tool today tool piano.mp3"
        },
        "midi": {
         "path": "runs/mp3tomidi-best-20261222-2229-polished-side-by-side/files/f0038.bin",
         "enc": true,
         "type": "audio/midi",
-        "name": "Olivera_Live_Zadar 1. Tool today tool piano.mid"
+        "name": "Olivera_Live_Zadar 1. 1. Tool today tool piano.mid"
        }
       },
       {
-       "label": "MIDI: 2. Best models",
+       "label": "MIDI: 2. 2. Best models",
        "kind": "midi",
        "best": false,
        "audio": {
         "path": "runs/mp3tomidi-best-20261222-2229-polished-side-by-side/files/f0041.bin",
         "enc": true,
         "type": "audio/mpeg",
-        "name": "Olivera_Live_Zadar 2. Best models tool piano.mp3"
+        "name": "Olivera_Live_Zadar 2. 2. Best models tool piano.mp3"
        },
        "midi": {
         "path": "runs/mp3tomidi-best-20261222-2229-polished-side-by-side/files/f0040.bin",
         "enc": true,
         "type": "audio/midi",
-        "name": "Olivera_Live_Zadar 2. Best models tool piano.mid"
+        "name": "Olivera_Live_Zadar 2. 2. Best models tool piano.mid"
        }
       },
       {
-       "label": "MIDI: 3. Best models + cleanup",
+       "label": "MIDI: 3. 3. Best models + cleanup",
        "kind": "midi",
        "best": false,
        "audio": {
         "path": "runs/mp3tomidi-best-20261222-2229-polished-side-by-side/files/f0043.bin",
         "enc": true,
         "type": "audio/mpeg",
-        "name": "Olivera_Live_Zadar 3. Best models + cleanup tool piano.mp3"
+        "name": "Olivera_Live_Zadar 3. 3. Best models + cleanup tool piano.mp3"
        },
        "midi": {
         "path": "runs/mp3tomidi-best-20261222-2229-polished-side-by-side/files/f0042.bin",
         "enc": true,
         "type": "audio/midi",
-        "name": "Olivera_Live_Zadar 3. Best models + cleanup tool piano.mid"
+        "name": "Olivera_Live_Zadar 3. 3. Best models + cleanup tool piano.mid"
        }
       }
      ]
@@ -423,54 +423,54 @@
        "midi": null
       },
       {
-       "label": "MIDI: 1. Tool today",
+       "label": "MIDI: 1. 1. Tool today",
        "kind": "midi",
        "best": false,
        "audio": {
         "path": "runs/mp3tomidi-best-20261222-2229-polished-side-by-side/files/f0046.bin",
         "enc": true,
         "type": "audio/mpeg",
-        "name": "Olivera_Live_Zadar 1. Tool today tool other.mp3"
+        "name": "Olivera_Live_Zadar 1. 1. Tool today tool other.mp3"
        },
        "midi": {
         "path": "runs/mp3tomidi-best-20261222-2229-polished-side-by-side/files/f0045.bin",
         "enc": true,
         "type": "audio/midi",
-        "name": "Olivera_Live_Zadar 1. Tool today tool other.mid"
+        "name": "Olivera_Live_Zadar 1. 1. Tool today tool other.mid"
        }
       },
       {
-       "label": "MIDI: 2. Best models",
+       "label": "MIDI: 2. 2. Best models",
        "kind": "midi",
        "best": false,
        "audio": {
         "path": "runs/mp3tomidi-best-20261222-2229-polished-side-by-side/files/f0048.bin",
         "enc": true,
         "type": "audio/mpeg",
-        "name": "Olivera_Live_Zadar 2. Best models tool other.mp3"
+        "name": "Olivera_Live_Zadar 2. 2. Best models tool other.mp3"
        },
        "midi": {
         "path": "runs/mp3tomidi-best-20261222-2229-polished-side-by-side/files/f0047.bin",
         "enc": true,
         "type": "audio/midi",
-        "name": "Olivera_Live_Zadar 2. Best models tool other.mid"
+        "name": "Olivera_Live_Zadar 2. 2. Best models tool other.mid"
        }
       },
       {
-       "label": "MIDI: 3. Best models + cleanup",
+       "label": "MIDI: 3. 3. Best models + cleanup",
        "kind": "midi",
        "best": false,
        "audio": {
         "path": "runs/mp3tomidi-best-20261222-2229-polished-side-by-side/files/f0050.bin",
         "enc": true,
         "type": "audio/mpeg",
-        "name": "Olivera_Live_Zadar 3. Best models + cleanup tool other.mp3"
+        "name": "Olivera_Live_Zadar 3. 3. Best models + cleanup tool other.mp3"
        },
        "midi": {
         "path": "runs/mp3tomidi-best-20261222-2229-polished-side-by-side/files/f0049.bin",
         "enc": true,
         "type": "audio/midi",
-        "name": "Olivera_Live_Zadar 3. Best models + cleanup tool other.mid"
+        "name": "Olivera_Live_Zadar 3. 3. Best models + cleanup tool other.mid"
        }
       }
      ]
